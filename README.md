@@ -1,2 +1,2 @@
-# advent-of-code-2025
+# advent-of-code
 Shared Advent of Code repo for friends!
